@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmetics</title>
+    <!----font family cdn link-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!---custom css link-->
+    <link rel="stylesheet" href="style.css">
+    <!-- favicon link image  -->
+     <link rel="shortcut icon" href="img/favicon.jpg" type="image/x-icon">
+</head>
+<body>
+    <!-- header and sections  -->
+<section class="header" id="header">
+    <a href="#" class="logo">Cosmetics<i class="fas fa-female"></i></a>
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#shop">Shop</a>
+        <a href="#message">Message</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#blog">Blogs</a>
+    </nav>
+    <div class="icons">
+        <div id="menu-btn"><img src="img/menu.png"  alt=""></div>
+        <a href="#" class="icon"><img src="img/vav.png" alt=""></a>
+    </div>
+</section>
+
+<!-- home section -->
+<section class="home" id="home">
+
+    <div class="slide active" style="background:url('img/img5.jpg') no-repeat; background-size: cover; background-position: center;">
+        <div class="content">
+            <span>Forever<br> Beautiful</span>
+            <h3>"Lorem ipsum dolor sit amet consectetur adipisicing elit. <br> Blanditiis quo fugit sit ad accusamus corrupti inventore<br> veritatis eum architecto
+                a reprehenderit minima quam,<br> quisquam quas sint debitis
+                dignissimos incidunt itaque."</h3>
+                <a href="#" class="btn">read  more</a>
+        </div>
+    </div>
+
+    <div class="slide" style="background:url('img/img1.jpg') no-repeat; background-size: cover; background-position: center;">
+            <div class="content">
+            <span>make up<br> Beautiful</span>
+            <h3>"Lorem ipsum dolor sit amet consectetur adipisicing elit. <br> Blanditiis quo fugit sit ad accusamus corrupti inventore<br> veritatis eum architecto
+                a reprehenderit minima quam,<br> quisquam quas sint debitis
+                dignissimos incidunt itaque."</h3>
+                <a href="#" class="btn">read  more</a>
+        </div>
+    </div>
+
+    <div class="slide" style="background:url('img/img2.png') no-repeat; background-size: cover; background-position: center;">
+            <div class="content">
+            <span>Natural skin<br>healthier</span>
+            <h3>"Lorem ipsum dolor sit amet consectetur adipisicing elit. <br> Blanditiis quo fugit sit ad accusamus corrupti inventore<br> veritatis eum architecto
+                a reprehenderit minima quam,<br> quisquam quas sint debitis
+                dignissimos incidunt itaque."</h3>
+                <a href="#" class="btn">read  more</a>
+        </div>
+    </div>
+
+    <div class="slide" style="background:url('img/img3.png') no-repeat; background-size: cover; background-position: center;">
+            <div class="content">
+            <span>never ending<br>Shining</span>
+            <h3>"Lorem ipsum dolor sit amet consectetur adipisicing elit. <br> Blanditiis quo fugit sit ad accusamus corrupti inventore<br> veritatis eum architecto
+                a reprehenderit minima quam,<br> quisquam quas sint debitis
+                dignissimos incidunt itaque."</h3>
+                <a href="#" class="btn">read  more</a>
+        </div>
+    </div>
+    <div class="slide" style="background:url('img/img4.png') no-repeat; background-size: cover; background-position: center;">
+            <div class="content">
+            <span>Forever young <br> not old</span>
+            <h3>"Lorem ipsum dolor sit amet consectetur adipisicing elit. <br> Blanditiis quo fugit sit ad accusamus corrupti inventore<br> veritatis eum architecto
+                a reprehenderit minima quam,<br> quisquam quas sint debitis
+                dignissimos incidunt itaque."</h3>
+                <a href="#" class="btn">read  more</a>
+        </div>
+    </div>
+
+    <div id="next-slide" onclick="next()">></div>
+    <div id="prev-slide" onclick="prev()"><</div>
+</section>
+
+<!-- categery section -->
+<section class="categery">
+    <!-- <h2>Categery</h2> -->
+    <div class="box-container">
+
+        <a href="#" class="box">
+            <img src="img/cate1.png" alt="">
+            <h3>Cution</h3>
+        </a>
+
+        <a href="#" class="box">
+            <img src="img/cate2.png" alt="">
+            <h3>Primers</h3>
+        </a>
+
+        <a href="#" class="box">
+            <img src="img/cate3.png" alt="">
+            <h3>Lip palm</h3>
+        </a>
+
+        <a href="#" class="box">
+            <img src="img/cate4.png" alt="">
+            <h3>conziller</h3>
+        </a>
+    </div>
+</section>
+
+<!-- about section start -->
+<section class="about" id="about">
+    <div class="img">
+        <img src="img/about.jpg" alt="">
+    </div>
+    <div class="content">
+        <div class="box">
+            <h3>About <span>Us</span></h3>
+                <p>"Lorem ipsum dolor sit amet consectetur adipisicing elit. <br> Blanditiis quo fugit sit ad accusamus corrupti inventore<br> veritatis eum architecto
+                a reprehenderit minima quam,<br> quisquam quas sint debitis
+                dignissimos incidunt itaque."</p>
+                <a href="#" class="btn">Read More</a>
+        </div>
+        <div class="icons-container" >
+            <div class="icons" style="background-color: black; color: #f08080;">
+                <i class="fas fa-address-card" style="font-size: 4rem;"></i>
+                <p style="color: snow; font-size: 2rem;">address cards</p>
+            </div>
+            <div class="icons" style="background-color: black; color: #f08080;">
+                <i class="fas fa-award" style="font-size: 4rem;"></i>
+                <p style="color: snow; font-size: 2rem;">award cards</p>
+            </div>
+            <div class="icons" style="background-color: black; color: #f08080;">
+                <i class="fas fa-gift" style="font-size: 4rem;"></i>
+                <p style="color: snow; font-size: 2rem;">gift cards</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- shop section starts -->
+<section class="shop" id="shop">
+    <div class="heading">Our <span>Shop</span></div>
+    <div class="box-container">
+
+        <div class="box">
+            <div class="img">
+                <img src="img/product1.png" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-eye"></a>
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="fas fa-share"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>airbrush matter</h3>
+                <div class="price">$40 <span class="pprice">$200.99</span></div>
+                <a href="#" class="btn">add to cart</a>
+            </div>
+        </div>
+
+        <div class="box">
+            <div class="img">
+                <img src="img/product2.png" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-eye"></a>
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="fas fa-share"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>lip stick</h3>
+                <div class="price">$40 <span class="pprice">$200.99</span></div>
+                <a href="#" class="btn">add to cart</a>
+            </div>
+        </div>
+
+        <div class="box">
+            <div class="img">
+                <img src="img/product3.png" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-eye"></a>
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="fas fa-share"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Primmer for face</h3>
+                <div class="price">$40 <span class="pprice">$200.99</span></div>
+                <a href="#" class="btn">add to cart</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- banner section start -->
+<section class="banner">
+    <div class="content">
+        <span>Special <span>Offer</span></span>
+        <h3>upto 50% off</h3>
+                <p>"Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        <a href="#" class="btn">Shop Now</a>
+     </div>
+</section>
+
+<!-- galary section start here -->
+<section class="gallery" id="gallery">
+    <h1 class="heading">Our <span>Gallery</span></h1>
+    <div class="box-container">
+
+        <div class="box">
+            <img src="img/gallery1.jpg" alt="">
+            <div class="content">
+                <h3>Face</h3>
+                <p>"Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <a href="#" class="btn">read more</a>
+            </div>
+        </div>
+
+        <div class="box">
+            <img src="img/gallery2.jpg" alt="">
+            <div class="content">
+                <h3>Eyes</h3>
+                <p>"Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <a href="#" class="btn">read more</a>
+            </div>
+        </div>
+
+        <div class="box">
+            <img src="img/gallery3.jpg" alt="">
+            <div class="content">
+                <h3>Lips</h3>
+                <p>"Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <a href="#" class="btn">read more</a>
+            </div>
+        </div>
+
+        <div class="box">
+            <img src="img/gallery4.jpg" alt="">
+            <div class="content">
+                <h3>Hair</h3>
+                <p>"Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <a href="#" class="btn">read more</a>
+            </div>
+        </div>
+
+        <div class="box">
+            <img src="img/gallery5.jpg" alt="">
+            <div class="content">
+                <h3>Make Up</h3>
+                <p>"Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <a href="#" class="btn">read more</a>
+            </div>
+        </div>
+
+        <div class="box">
+            <img src="img/gallery6.jpg" alt="">
+            <div class="content">
+                <h3>Skin Care</h3>
+                <p>"Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <a href="#" class="btn">read more</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!---message section start-->
+<section class="message" id="message">
+    <form action="">
+        <h3>get in <span>touch</span></h3>
+        <input type="text" placeholder="full name" class="box">
+        <input type="email" placeholder="email" class="box">
+        <input type="text" placeholder="phone" class="box">
+        <textarea placeholder="message" class="box" cols="30" rows="10"></textarea>
+        <input type="submit" value="send message" class="btn">
+    </form>
+</section>
+
+<!-- blog section starts -->
+<section class="blog" id="blog">
+    <h1 class="heading">Our daily <span>blogs</span></h1>
+    <div class="box-container">
+
+        <div class="box">
+            <div class="img">
+                <img src="img/blog1.jpg" alt="">
+            </div>
+            <div class="content">
+                <div class="date">
+                <h3>12</h3>
+                <span>jan</span>
+            </div>
+            <a href="#" class="user"><i class="fas fa-user"></i>by admin</a>
+            <a href="#" class="title">blog title goes here...</a>
+            <a href="#" class="btn">read more</a>
+        </div>
+    </div>
+        <div class="box">
+            <div class="img">
+                <img src="img/blog2.jpg" alt="">
+            </div>
+            <div class="content">
+                <div class="date">
+                <h3>12</h3>
+                <span>jan</span>
+            </div>
+            <a href="#" class="user"><i class="fas fa-user"></i>by admin</a>
+            <a href="#" class="title">blog title goes here...</a>
+            <a href="#" class="btn">read more</a>
+        </div>
+    </div>
+        <div class="box">
+            <div class="img">
+                <img src="img/blog3.jpg" alt="">
+            </div>
+            <div class="content">
+                <div class="date">
+                <h3>12</h3>
+                <span>jan</span>
+            </div>
+            <a href="#" class="user"><i class="fas fa-user"></i>by admin</a>
+            <a href="#" class="title">blog title goes here...</a>
+            <a href="#" class="btn">read more</a>
+        </div>
+    </div>
+
+    </div>
+</section>
+
+<!-- service section starts -->
+<section class="services">
+
+    <div class="box">
+        <img src="img/icon1.png" alt="">
+        <h3>free delivery</h3>
+        <p>"Lorem ipsum dolor sit amet consectetur."</p>
+    </div>
+    <div class="box">
+        <img src="img/icon2.png" alt="">
+        <h3>secure payment</h3>
+        <p>"Lorem ipsum dolor sit amet consectetur."</p>
+    </div>
+    <div class="box">
+        <img src="img/icon3.png" alt="">
+        <h3>24/hrs support</h3>
+        <p>"Lorem ipsum dolor sit amet consectetur."</p>
+    </div>
+</section>
+
+<!-- footer section starts -->
+<section class="footer">
+    <div class="box-container">
+        <div class="box">
+            <h3>quick links</h3>
+        <a href="#home" class="link"><i class="fas fa-angle-right"></i>Home</a>
+        <a href="#about" class="link"><i class="fas fa-angle-right"></i>About</a>
+        <a href="#shop" class="link"><i class="fas fa-angle-right"></i>Shop</a>
+        <a href="#message" class="link"><i class="fas fa-angle-right"></i>Message</a>
+        <a href="#gallery" class="link"><i class="fas fa-angle-right"></i>Gallery</a>
+        <a href="#blog" class="link"><i class="fas fa-angle-right"></i>Blogs</a>
+        </div>
+        <div class="box">
+        <h3>Extra links</h3>
+        <a href="#" class="link"><i class="fas fa-angle-right"></i>my favourite</a>
+        <a href="#" class="link"><i class="fas fa-angle-right"></i>my order</a>
+        <a href="#" class="link"><i class="fas fa-angle-right"></i>my wishlist</a>
+        <a href="#" class="link"><i class="fas fa-angle-right"></i>policy & privacy</a>
+        <a href="#" class="link"><i class="fas fa-angle-right"></i>terms of use</a>
+        </div>
+        <div class="box">
+        <h3>Contact Info</h3>
+        <a href="#" class="link"><i class="fas fa-phone"></i>+252 61 8 764534</a>
+        <a href="#" class="link"><i class="fas fa-evelope"></i>ryancashara@gmail.com</a>
+        <a href="#" class="link"><i class="fa fa-map"></i>Somalia , Mogadishu - 12678</a>
+        <div class="share">
+            <a href="#" class="fab fa-facebook-f"></a>
+            <a href="#" class="fab fa-instagram"></a>
+            <a href="#" class="fab fa-twitter"></a>
+            <a href="#" class="fab fa-linkedin"></a>
+        </div>
+        </div>
+        <div class="box" style="margin-left: auto; margin-right: auto;">
+            <h3>newsletter</h3>
+            <p>subscribe for latest updates</p>
+            <form action="">
+                <input type="email" placeholder="Email address" id="" class="email">
+                <input type="submit" value="subscribe" id="subscribe"class="btn">
+            </form>
+        </div>
+    </div>
+    <div class="credit">created by <span>Ryan_coder</span> ||  All Right Reserved &COPY; 2025</div>
+</section>
+<a href="#" class="btn" style="left: 0; rig"><i class="fas fa-angle-up"></i></a>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!----custom js link -->
+    <script src="script.js"></script>
+</body>
+</html>
